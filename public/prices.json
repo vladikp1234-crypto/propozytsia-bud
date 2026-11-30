@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "city": "kiev",
   "source": "rabotniki.ua",
   "stats": {
@@ -63,17 +63,17 @@
       "min": 280,
       "max": 600,
       "unit": "м²",
-      "price": 455,
+      "price": 453,
       "name": "Підготовка бетонної стіни під фарбування або шпалери",
       "cat": "malyarnye-raboty",
       "url": "https://www.rabotniki.ua/uk/malyarnye-raboty/kiev"
     },
     "painting": {
-      "count": 127,
+      "count": 126,
       "min": 140,
       "max": 320,
       "unit": "м²",
-      "price": 210,
+      "price": 209,
       "name": "Фарбування стін",
       "cat": "malyarnye-raboty",
       "url": "https://www.rabotniki.ua/uk/malyarnye-raboty/kiev"
@@ -83,7 +83,7 @@
       "min": 250,
       "max": 400,
       "unit": "м²",
-      "price": 317,
+      "price": 318,
       "name": "Укладання ламінату",
       "cat": "napolnye-pokrytiya",
       "url": "https://www.rabotniki.ua/uk/napolnye-pokrytiya/kiev"

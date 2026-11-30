@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "source": "epicentrk.ua",
   "stats": {
     "found": 20,
@@ -17,8 +17,8 @@
       },
       {
         "name": "Ламінат SWISS KRONO Easy Step 4V Дуб Базель 33/АС5/8 мм (7989)",
-        "price": 570,
-        "retail": 570,
+        "price": 580,
+        "retail": 580,
         "count": 60,
         "url": "https://epicentrk.ua/ua/shop/laminat-swiss-krono-easy-step-4v-dub-bazel-33-as5-8-mm-7989.html"
       },
@@ -33,52 +33,52 @@
     ],
     "tile": [
       {
-        "name": "Плитка Golden Tile Grittiland grey GT2940 30,7x60,7 см",
-        "price": 399,
-        "retail": 399,
+        "name": "Плитка Golden Tile Misto Mattone brown 3F7830 40x40 см",
+        "price": 422,
+        "retail": 422,
         "count": 56,
-        "url": "https://epicentrk.ua/ua/shop/plytka-golden-tile-grittiland-grey-gt2940-30-7x60-7-sm.html"
+        "url": "https://epicentrk.ua/ua/shop/plitka-golden-tile-misto-mattone-korichnevyy-3f7830-40x40.html"
       },
       {
-        "name": "Плитка Cersanit Pinewood light gray 18,5x59,8 см",
+        "name": "Плитка Cersanit Yasmina brown 18,5х59,8 см",
         "price": 559,
         "retail": 559,
-        "count": 58,
-        "url": "https://epicentrk.ua/ua/shop/plitka-cersanit-pinevud-svetlo-seraya-18-5x59-8.html"
+        "count": 56,
+        "url": "https://epicentrk.ua/ua/shop/plitka-opoczno-yasmina-braun-18-5kh59-8-.html"
       },
       null
     ],
     "paint": [
       {
-        "name": "Фарба акрилова Polifarb DIAMOND 2 глибокий мат прозорий 2,7 л",
-        "price": 26.91,
-        "retail": 942,
-        "count": 23,
-        "url": "https://epicentrk.ua/ua/shop/farba-akrylova-polifarb-diamond-2-hlybokyi-mat-prozoryi-2-7-l.html"
+        "name": "Фарба інтер'єрна акрилова Polifarb Акрилтікс мат база під тонування 3 л",
+        "price": 20,
+        "retail": 700,
+        "count": 20,
+        "url": "https://epicentrk.ua/ua/shop/farba-interierna-akrylova-polifarb-akryltiks-mat-baza-pid-tonuvannia-3-l.html"
       },
       {
-        "name": "Емаль поліуретанова Kompozit ELIT RAL 7024 графіт шовковистий мат 2,5 л",
-        "price": 28.34,
-        "retail": 992,
-        "count": 25,
-        "url": "https://epicentrk.ua/ua/shop/emal-poliuretanova-kompozit-elit-ral-7024-hrafit-shovkovystyi-mat-2-5-l.html"
+        "name": "Емаль антикорозійна Kompozit 3 в 1 PROTECT шовковистий мат графітовий сірий 2,7 кг",
+        "price": 27.77,
+        "retail": 972,
+        "count": 26,
+        "url": "https://epicentrk.ua/ua/shop/emal-kompozit-antikorrozionnaya-3-v-1-protect-ral-7024-grafitovyy-seryy-ral-7024-shelkovistyy-mat-2-7-kg.html"
       },
       null
     ],
     "wallpaper": [
       {
-        "name": "Шпалери на паперовій основі вологостійкі Шарм 167-06 Jute 0,53х10 м 20 шт. Grey (6348187b5",
-        "price": 195,
-        "retail": 195,
+        "name": "Шпалери вінілові на паперовій основі Слов'янські шпалери Соmfort Аккорд 9435-05 0,53x10,05",
+        "price": 207.6,
+        "retail": 207.6,
         "count": 45,
-        "url": "https://epicentrk.ua/ua/shop/mplc-spaleri-na-paperovij-osnovi-vologostijki-sarm-167-06-jute-0-53h10-m-20-st-grey-6348187b545099340e54c7b4-1f0782a0-6da6-6f5c-af95-551e2047f17a.html"
+        "url": "https://epicentrk.ua/ua/shop/shpalery-vinilovi-na-paperovii-osnovi-slovianski-shpalery-somfort-akkord-9435-05-0-53x10-05-m.html"
       },
       {
-        "name": "Шпалери вінілові на флізеліновій основі Sintra BASICS, MACRAME UNI 454602 0,53x10,05 м",
-        "price": 533,
-        "retail": 533,
-        "count": 28,
-        "url": "https://epicentrk.ua/ua/shop/oboi-vinilovye-na-flizelinovoy-osnove-sintra-basics-macrame-uni-454602-0-53x10-05-m.html"
+        "name": "Шпалери вінілові на флізеліновій основі Слов'янські шпалери Office Style 1250-10 1,06x10,0",
+        "price": 578,
+        "retail": 578,
+        "count": 27,
+        "url": "https://epicentrk.ua/ua/shop/shpalery-vinilovi-na-flizelinovii-osnovi-slovianski-shpalery-office-style-1250-10-1-06x10-05-m.html"
       },
       {
         "name": "Шпалери вінілові гарячого тиснення Sintra MATEO UNI 532331 1,06x10,05 м",
@@ -117,28 +117,28 @@
     ],
     "entry": [
       {
-        "name": "Двері вхідні TEHNO DVERI з приварною ручкою металеві однолистові праві 680х2000 мм Мокрий ",
-        "price": 10616,
-        "retail": 10616,
+        "name": "Двері вхідні Redfort Технічні 860х2050 з лиштвою ліва Сірий (44178089l)",
+        "price": 10275,
+        "retail": 10275,
         "count": 30,
-        "url": "https://epicentrk.ua/ua/shop/mplc-dveri-vhidni-tehno-dveri-z-privarnou-ruckou-metalevi-odnolistovi-pravi-680h2000-mm-mokrij-asfal-t-1ef24b60-9d76-6f7a-8a3c-c3fdec1f411d.html"
+        "url": "https://epicentrk.ua/ua/shop/mplc-dveri-vkhidni-redfort-tekhnichni-860kh2050-z-lishtvoyu-liva-sirii-44178089l-1ec78510-c933-64a6-ac4d-2915a667e2c8.html"
       },
       null
     ],
     "radiators": [
       {
-        "name": "Радіатор сталевий Hi-Therm 22 тип 500x1400 бічний",
-        "price": 4602,
-        "retail": 4602,
+        "name": "Радіатор сталевий Evro-Termo 22VK 500x800",
+        "price": 4595,
+        "retail": 4595,
         "count": 56,
-        "url": "https://epicentrk.ua/ua/shop/radiator-stalevyi-hi-therm-22-typ-500x1400-bichnyi.html"
+        "url": "https://epicentrk.ua/ua/shop/radiator-stalevyi-evro-termo-22vk-500x800.html"
       },
       {
-        "name": "Радіатор біметалевий Evro-Termo Секционный 350/96 10 секцій (70214275)",
-        "price": 5020,
-        "retail": 5020,
-        "count": 46,
-        "url": "https://epicentrk.ua/ua/shop/radiator-bimetallicheskiy-evro-termo-sektsionnyy-350-96-10-sektsiy-70214275.html"
+        "name": "Радіатор біметалевий секційний Energo для опалення 500х96 мм (20261)",
+        "price": 5050,
+        "retail": 5050,
+        "count": 45,
+        "url": "https://epicentrk.ua/ua/shop/mplc-radiator-bimetalevij-sekcijnij-energo-dla-opalenna-500h96-mm-20261-1f10685f-84e2-6998-94c1-43b03d826328.html"
       }
     ],
     "decor": [
