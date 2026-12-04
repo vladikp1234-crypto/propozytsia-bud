@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "city": "kiev",
   "source": "rabotniki.ua",
   "stats": {
@@ -13,7 +13,7 @@
       "min": 250,
       "max": 550,
       "unit": "м²",
-      "price": 411,
+      "price": 418,
       "name": "Ручна Маякова штукатурка (до 2 см)",
       "cat": "shtukaturnye-raboty",
       "url": "https://www.rabotniki.ua/uk/shtukaturnye-raboty/kiev"
@@ -33,7 +33,7 @@
       "min": 25,
       "max": 55,
       "unit": "м²",
-      "price": 41,
+      "price": 42,
       "name": "Грунтовка стін, стелі (1 шар) під штукатурку",
       "cat": "shtukaturnye-raboty",
       "url": "https://www.rabotniki.ua/uk/shtukaturnye-raboty/kiev"
@@ -43,7 +43,7 @@
       "min": 250,
       "max": 600,
       "unit": "м²",
-      "price": 412,
+      "price": 419,
       "name": "Цементно-піщана стяжка до 5 см",
       "cat": "chernovye-raboty-po-polu",
       "url": "https://www.rabotniki.ua/uk/chernovye-raboty-po-polu/kiev"
@@ -53,27 +53,27 @@
       "min": 700,
       "max": 1500,
       "unit": "м²",
-      "price": 1048,
+      "price": 1062,
       "name": "Укладання плитки на стіни",
       "cat": "plitochnye-raboty",
       "url": "https://www.rabotniki.ua/uk/plitochnye-raboty/kiev"
     },
     "putty": {
-      "count": 88,
+      "count": 87,
       "min": 280,
       "max": 600,
       "unit": "м²",
-      "price": 465,
+      "price": 470,
       "name": "Підготовка бетонної стіни під фарбування або шпалери",
       "cat": "malyarnye-raboty",
       "url": "https://www.rabotniki.ua/uk/malyarnye-raboty/kiev"
     },
     "painting": {
-      "count": 128,
+      "count": 127,
       "min": 140,
       "max": 320,
       "unit": "м²",
-      "price": 211,
+      "price": 215,
       "name": "Фарбування стін",
       "cat": "malyarnye-raboty",
       "url": "https://www.rabotniki.ua/uk/malyarnye-raboty/kiev"
@@ -83,7 +83,7 @@
       "min": 250,
       "max": 400,
       "unit": "м²",
-      "price": 319,
+      "price": 323,
       "name": "Укладання ламінату",
       "cat": "napolnye-pokrytiya",
       "url": "https://www.rabotniki.ua/uk/napolnye-pokrytiya/kiev"
@@ -93,7 +93,7 @@
       "min": 180,
       "max": 320,
       "unit": "м.пог.",
-      "price": 258,
+      "price": 265,
       "name": "Монтаж плінтуса",
       "cat": "napolnye-pokrytiya",
       "url": "https://www.rabotniki.ua/uk/napolnye-pokrytiya/kiev"
@@ -110,10 +110,10 @@
     },
     "roofing": {
       "count": 37,
-      "min": 200,
+      "min": 210,
       "max": 430,
       "unit": "м²",
-      "price": 308,
+      "price": 323,
       "name": "Укладання металочерепиці",
       "cat": "krovelnye-raboty",
       "url": "https://www.rabotniki.ua/uk/krovelnye-raboty/kiev"
@@ -133,17 +133,17 @@
       "min": 495,
       "max": 1000,
       "unit": "м²",
-      "price": 709,
+      "price": 720,
       "name": "Монтаж перегородок",
       "cat": "montazh-gipsokartona",
       "url": "https://www.rabotniki.ua/uk/montazh-gipsokartona/kiev"
     },
     "wallpaper": {
-      "count": 83,
+      "count": 82,
       "min": 160,
       "max": 300,
       "unit": "м²",
-      "price": 212,
+      "price": 216,
       "name": "Поклейка шпалер",
       "cat": "pokleyka-oboev",
       "url": "https://www.rabotniki.ua/uk/pokleyka-oboev/kiev"
