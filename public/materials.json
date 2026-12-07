@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "source": "epicentrk.ua",
   "stats": {
     "found": 20,
@@ -9,11 +9,11 @@
   "cats": {
     "floorcover": [
       {
-        "name": "Ламінат King Floor Premium Line V4 KF224 дуб неаполь 32/АС4/8 мм (D4608)",
+        "name": "Ламінат King Floor Premium Line V4 дуб квебек 32/АС4/8 мм (KF211)",
         "price": 480,
         "retail": 480,
         "count": 58,
-        "url": "https://epicentrk.ua/ua/shop/laminat-swiss-krono-premium-line-v4-kf224-dub-neapol-32-as4-8-mm-d4608.html"
+        "url": "https://epicentrk.ua/ua/shop/laminat-king-floor-premium-line-kf211-dub-kvebek-32-as4.html"
       },
       {
         "name": "Ламінат SWISS KRONO Olympus Hermes Elm 33/АС5/8 мм (D3710)",
@@ -34,9 +34,9 @@
     "tile": [
       {
         "name": "Плитка Golden Tile WILNO білий Geometria WN0151 25x40 см",
-        "price": 422,
-        "retail": 422,
-        "count": 58,
+        "price": 423.2,
+        "retail": 423.2,
+        "count": 57,
         "url": "https://epicentrk.ua/ua/shop/plytka-golden-tile-wilno-bilyi-geometria-wn0151-25x40-sm.html"
       },
       {
@@ -57,28 +57,28 @@
         "url": "https://epicentrk.ua/ua/shop/emal-antykoroziina-polifarb-zakhyst-3v1-molotok-antratsyt-hlianets-2-kh.html"
       },
       {
-        "name": "Емаль поліуретанова Kompozit ELIT RAL 7024 графіт шовковистий мат 2,5 л",
-        "price": 39.74,
-        "retail": 1391,
-        "count": 28,
-        "url": "https://epicentrk.ua/ua/shop/emal-poliuretanova-kompozit-elit-ral-7024-hrafit-shovkovystyi-mat-2-5-l.html"
+        "name": "Фарба фасадна силіконова Kompozit FACADE LUXE (база А) мат білий 4,2 кг",
+        "price": 33.03,
+        "retail": 1156,
+        "count": 27,
+        "url": "https://epicentrk.ua/ua/shop/kraska-silikonovaya-kompozit-facade-luxe-baza-a-mat-belyy-4-2-kg.html"
       },
       null
     ],
     "wallpaper": [
       {
-        "name": "Шпалери паперові сiмплекс Еліс Сірий (1601)",
+        "name": "Шпалери паперові симплекс Континент Еліт Світло-сірий (1576)",
         "price": 192,
         "retail": 192,
-        "count": 51,
-        "url": "https://epicentrk.ua/ua/shop/mplc-spaleri-paperovi-simpleks-elis-sirij-1601-1f15f28b-2e88-6fd2-89b1-55de52af32be.html"
+        "count": 50,
+        "url": "https://epicentrk.ua/ua/shop/mplc-spaleri-paperovi-simpleks-kontinent-elit-svitlo-sirij-1576-1efd67cd-f542-6576-83aa-e377a3645a99.html"
       },
       {
-        "name": "Шпалери вінілові на флізеліновій основі Sintra BASICS, MACRAME UNI 454602 0,53x10,05 м",
-        "price": 533,
-        "retail": 533,
-        "count": 22,
-        "url": "https://epicentrk.ua/ua/shop/oboi-vinilovye-na-flizelinovoy-osnove-sintra-basics-macrame-uni-454602-0-53x10-05-m.html"
+        "name": "Шпалери CROCUS Лотандо Е0108 вінілові гарячого тиснення на флізеліновій основі 1,06 м",
+        "price": 450,
+        "retail": 450,
+        "count": 25,
+        "url": "https://epicentrk.ua/ua/shop/mplc-spaleri-crocus-lotando-e0108-vinilovi-garacogo-tisnenna-na-flizelinovij-osnovi-1-06-m-1f112375-47b3-6df2-81c0-3d946d3af1e5.html"
       },
       {
         "name": "Шпалери вінілові гарячого тиснення Sintra LEAVES 521038 1,06x10,05 м",
@@ -117,44 +117,44 @@
     ],
     "entry": [
       {
-        "name": "Двері вхідні TEHNO DVERI з приварною ручкою металеві однолистові праві 780х1900 мм Мокрий ",
+        "name": "Двері вхідні TEHNO DVERI з приварною ручкою металеві однолистові праві 680х2000 мм Мокрий ",
         "price": 10616,
         "retail": 10616,
         "count": 34,
-        "url": "https://epicentrk.ua/ua/shop/mplc-dveri-vhidni-tehno-dveri-z-privarnou-ruckou-metalevi-odnolistovi-pravi-780h1900-mm-mokrij-asfal-t-1ef24b4e-8c35-60f2-b2fc-8387f49439aa.html"
+        "url": "https://epicentrk.ua/ua/shop/mplc-dveri-vhidni-tehno-dveri-z-privarnou-ruckou-metalevi-odnolistovi-pravi-680h2000-mm-mokrij-asfal-t-1ef24b60-9d76-6f7a-8a3c-c3fdec1f411d.html"
       },
       null
     ],
     "radiators": [
       {
-        "name": "Радіатор сталевий Hi-Therm панельний 22 тип 500x1100 бічний",
-        "price": 4939,
-        "retail": 4939,
-        "count": 56,
-        "url": "https://epicentrk.ua/ua/shop/radiator-stalevyi-hi-therm-panelnyi-22-typ-500x1100-bichnyi.html"
+        "name": "Радіатор сталевий Hi-Therm 22 тип 500x1000 бічний (2026)",
+        "price": 4786,
+        "retail": 4786,
+        "count": 55,
+        "url": "https://epicentrk.ua/ua/shop/radiator-stalevyi-hi-therm-22-typ-500x1000-bichnyi-2026.html"
       },
       {
         "name": "Радіатор біметалевий Evro-Termo Секционный 350/96 10 секцій (70214275)",
-        "price": 5020,
-        "retail": 5020,
+        "price": 4954,
+        "retail": 4954,
         "count": 44,
         "url": "https://epicentrk.ua/ua/shop/radiator-bimetallicheskiy-evro-termo-sektsionnyy-350-96-10-sektsiy-70214275.html"
       }
     ],
     "decor": [
       {
-        "name": "Декоративна штукатурка короїд Ceresit CT 35 (сіра база) 2 мм 25 кг",
-        "price": 579,
-        "retail": 579,
-        "count": 12,
-        "url": "https://epicentrk.ua/ua/shop/dekorativnaya-shtukaturka-koroed-ceresit-2-mm-25-kg.html"
+        "name": "Декоративна штукатурка фасадна мінеральна Дубова кора ELEMENT MINERAL R20 25 кг",
+        "price": 592,
+        "retail": 592,
+        "count": 14,
+        "url": "https://epicentrk.ua/ua/shop/mplc-dekorativna-stukaturka-fasadna-mineral-na-dubova-kora-element-mineral-r20-25-kg-1f1b6833-17fb-6ec2-bbc5-db06cee8e024.html"
       },
       {
-        "name": "Венеціанська штукатурка COLORINA FRESCO VENEZIANO з ефектом мармуру 1 кг",
-        "price": 1060,
-        "retail": 1060,
-        "count": 7,
-        "url": "https://epicentrk.ua/ua/shop/venetsianska-shtukaturka-colorina-fresco-veneziano-z-efektom-marmuru-1-kh.html"
+        "name": "Венеціанська штукатурка моделювальна Feidal Veneciano 1 кг напівпрозорий",
+        "price": 1204,
+        "retail": 1204,
+        "count": 6,
+        "url": "https://epicentrk.ua/ua/shop/venetsianskaya-shtukaturka-feidal-veneciano-1-kg.html"
       }
     ],
     "boiler": [
@@ -168,9 +168,9 @@
       null,
       {
         "name": "Бойлер непрямого нагріву Micoe DS250L (19748869)",
-        "price": 49143,
-        "retail": 49143,
-        "count": 28,
+        "price": 49314,
+        "retail": 49314,
+        "count": 32,
         "url": "https://epicentrk.ua/ua/shop/mplc-bojler-nepramogo-nagrivu-micoe-ds250l-19748869-1ef611b3-5685-6cca-a1a6-99359df35a90.html"
       }
     ]
