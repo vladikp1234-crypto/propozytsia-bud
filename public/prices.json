@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "city": "kiev",
   "source": "rabotniki.ua",
   "stats": {
@@ -29,7 +29,7 @@
       "url": "https://www.rabotniki.ua/uk/shtukaturnye-raboty/kiev"
     },
     "walls_primer": {
-      "count": 111,
+      "count": 112,
       "min": 25,
       "max": 55,
       "unit": "м²",
@@ -79,11 +79,11 @@
       "url": "https://www.rabotniki.ua/uk/malyarnye-raboty/kiev"
     },
     "laminate": {
-      "count": 84,
+      "count": 86,
       "min": 250,
       "max": 430,
       "unit": "м²",
-      "price": 328,
+      "price": 325,
       "name": "Укладання ламінату",
       "cat": "napolnye-pokrytiya",
       "url": "https://www.rabotniki.ua/uk/napolnye-pokrytiya/kiev"
@@ -103,7 +103,7 @@
       "min": 2200,
       "max": 4000,
       "unit": "шт.",
-      "price": 3017,
+      "price": 3120,
       "name": "Установка міжкімнатних дверей",
       "cat": "dveri",
       "url": "https://www.rabotniki.ua/uk/dveri/kiev"
@@ -123,27 +123,27 @@
       "min": 810,
       "max": 1520,
       "unit": "м²",
-      "price": 1088,
+      "price": 1109,
       "name": "Утеплення фасаду",
       "cat": "fasadnye-raboty",
       "url": "https://www.rabotniki.ua/uk/fasadnye-raboty/kiev"
     },
     "gk_partition": {
-      "count": 102,
+      "count": 103,
       "min": 495,
       "max": 1000,
       "unit": "м²",
-      "price": 737,
+      "price": 732,
       "name": "Монтаж перегородок",
       "cat": "montazh-gipsokartona",
       "url": "https://www.rabotniki.ua/uk/montazh-gipsokartona/kiev"
     },
     "wallpaper": {
-      "count": 81,
+      "count": 82,
       "min": 160,
       "max": 300,
       "unit": "м²",
-      "price": 217,
+      "price": 220,
       "name": "Поклейка шпалер",
       "cat": "pokleyka-oboev",
       "url": "https://www.rabotniki.ua/uk/pokleyka-oboev/kiev"
