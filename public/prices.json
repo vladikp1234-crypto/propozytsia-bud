@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "city": "kiev",
   "source": "rabotniki.ua",
   "stats": {
@@ -43,7 +43,7 @@
       "min": 250,
       "max": 600,
       "unit": "м²",
-      "price": 404,
+      "price": 397,
       "name": "Цементно-піщана стяжка до 5 см",
       "cat": "chernovye-raboty-po-polu",
       "url": "https://www.rabotniki.ua/uk/chernovye-raboty-po-polu/kiev"
@@ -51,9 +51,9 @@
     "tile": {
       "count": 155,
       "min": 700,
-      "max": 1500,
+      "max": 1450,
       "unit": "м²",
-      "price": 1018,
+      "price": 999,
       "name": "Укладання плитки на стіни",
       "cat": "plitochnye-raboty",
       "url": "https://www.rabotniki.ua/uk/plitochnye-raboty/kiev"
@@ -73,7 +73,7 @@
       "min": 140,
       "max": 320,
       "unit": "м²",
-      "price": 211,
+      "price": 207,
       "name": "Фарбування стін",
       "cat": "malyarnye-raboty",
       "url": "https://www.rabotniki.ua/uk/malyarnye-raboty/kiev"
@@ -121,9 +121,9 @@
     "facade_insul": {
       "count": 53,
       "min": 810,
-      "max": 1520,
+      "max": 1500,
       "unit": "м²",
-      "price": 1109,
+      "price": 1058,
       "name": "Утеплення фасаду",
       "cat": "fasadnye-raboty",
       "url": "https://www.rabotniki.ua/uk/fasadnye-raboty/kiev"
