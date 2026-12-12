@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "source": "epicentrk.ua",
   "stats": {
     "found": 18,
@@ -10,17 +10,17 @@
     "floorcover": [
       {
         "name": "Ламінат King Floor Premium Line V4 KF224 дуб неаполь 32/АС4/8 мм (D4608)",
-        "price": 509.93,
-        "retail": 509.93,
-        "count": 57,
+        "price": 510,
+        "retail": 510,
+        "count": 56,
         "url": "https://epicentrk.ua/ua/shop/laminat-swiss-krono-premium-line-v4-kf224-dub-neapol-32-as4-8-mm-d4608.html"
       },
       {
-        "name": "Ламінат SWISS KRONO Olympus Ares Oak 33/АС5/8 мм (D4904)",
-        "price": 621,
-        "retail": 621,
+        "name": "Ламінат AGT Natura Ultra Line 4V Patara 33/АС5/8 мм (PRK214)",
+        "price": 616,
+        "retail": 616,
         "count": 60,
-        "url": "https://epicentrk.ua/ua/shop/laminat-swiss-krono-olympus-ares-oak-33-as5-8-mm-d4904.html"
+        "url": "https://epicentrk.ua/ua/shop/laminat-agt-natura-line-ultra-4v-patara-33-as5-8-mm-prk214.html"
       },
       null,
       {
@@ -57,28 +57,28 @@
         "url": "https://epicentrk.ua/ua/shop/emal-antykoroziina-polifarb-zakhyst-3v1-molotok-antratsyt-hlianets-2-kh.html"
       },
       {
-        "name": "Фарба інтер'єрна акрилова Kompozit ULTRAMATT NEO глибокий мат білий 14 кг",
-        "price": 30.23,
-        "retail": 1058,
-        "count": 29,
-        "url": "https://epicentrk.ua/ua/shop/farba-interierna-akrylova-kompozit-ultramatt-neo-hlybokyi-mat-bilyi-14-kh.html"
+        "name": "Емаль антикорозійна Kompozit 3 в 1 PROTECT шовковистий мат графітовий сірий 2,7 кг",
+        "price": 28.54,
+        "retail": 999,
+        "count": 30,
+        "url": "https://epicentrk.ua/ua/shop/emal-kompozit-antikorrozionnaya-3-v-1-protect-ral-7024-grafitovyy-seryy-ral-7024-shelkovistyy-mat-2-7-kg.html"
       },
       null
     ],
     "wallpaper": [
       {
         "name": "Шпалери вінілові на паперовій основі миючі під камінь 0,53x10,05 м Коричневий (5792-02)",
-        "price": 199,
-        "retail": 199,
-        "count": 50,
+        "price": 205,
+        "retail": 205,
+        "count": 48,
         "url": "https://epicentrk.ua/ua/shop/mplc-spaleri-vinilovi-na-paperovij-osnovi-miuci-pid-kamin-0-53x10-05-m-koricnevij-5792-02-1f0537fe-d6ba-69ba-82d7-7b9daf5e4546.html"
       },
       {
-        "name": "Шпалери вінілові на флізеліновій основі Sintra Swing 460009 1,06x10,05 м",
-        "price": 529.5,
-        "retail": 529.5,
-        "count": 31,
-        "url": "https://epicentrk.ua/ua/shop/oboi-vinilovye-na-flizelinovoy-osnove-sintra-swing-460009-1-06x10-05-m.html"
+        "name": "Шпалери самоклейні YM-02 2800x500x2 мм Бежевий меланж (3DPanda-2062)",
+        "price": 467,
+        "retail": 467,
+        "count": 32,
+        "url": "https://epicentrk.ua/ua/shop/mplc-spaleri-samoklejni-ym-02-2800x500x2-mm-bezevij-melanz-3dpanda-2062-1efa06a5-345b-6c22-bae7-0b6c35fddeb8.html"
       },
       null
     ],
@@ -112,8 +112,8 @@
     "entry": [
       {
         "name": "Двері вхідні TEHNO DVERI з приварною ручкою металеві однолистові праві 680х2000 мм Мокрий ",
-        "price": 10616,
-        "retail": 10616,
+        "price": 10731,
+        "retail": 10731,
         "count": 32,
         "url": "https://epicentrk.ua/ua/shop/mplc-dveri-vhidni-tehno-dveri-z-privarnou-ruckou-metalevi-odnolistovi-pravi-680h2000-mm-mokrij-asfal-t-1ef24b60-9d76-6f7a-8a3c-c3fdec1f411d.html"
       },
@@ -121,17 +121,17 @@
     ],
     "radiators": [
       {
-        "name": "Радіатор сталевий Evro-Termo 22K 300x1400",
-        "price": 4602.8,
-        "retail": 4602.8,
-        "count": 53,
-        "url": "https://epicentrk.ua/ua/shop/radiator-stalevyi-evro-termo-22k-300x1400.html"
+        "name": "Радіатор сталевий Hi-Therm 22 тип 500x1000 бічний (2026)",
+        "price": 4767,
+        "retail": 4767,
+        "count": 54,
+        "url": "https://epicentrk.ua/ua/shop/radiator-stalevyi-hi-therm-22-typ-500x1000-bichnyi-2026.html"
       },
       {
         "name": "Радіатор біметалевий Evro-Termo Секционный 350/96 10 секцій (70214275)",
-        "price": 4954,
-        "retail": 4954,
-        "count": 42,
+        "price": 4990,
+        "retail": 4990,
+        "count": 43,
         "url": "https://epicentrk.ua/ua/shop/radiator-bimetallicheskiy-evro-termo-sektsionnyy-350-96-10-sektsiy-70214275.html"
       }
     ],
@@ -140,13 +140,13 @@
         "name": "Штукатурка декоративна Teknodeko Cizgili Короїд 25 кг Білий (25004616)",
         "price": 584,
         "retail": 584,
-        "count": 14,
+        "count": 13,
         "url": "https://epicentrk.ua/ua/shop/mplc-stukaturka-dekorativna-teknodeko-cizgili-koroid-25-kg-bilij-25004616-1f001c1f-2455-6130-a19f-930d300a9daa.html"
       },
       {
         "name": "Венеціанська штукатурка моделювальна Feidal Veneciano 1 кг напівпрозорий",
-        "price": 1198,
-        "retail": 1198,
+        "price": 1348,
+        "retail": 1348,
         "count": 6,
         "url": "https://epicentrk.ua/ua/shop/venetsianskaya-shtukaturka-feidal-veneciano-1-kg.html"
       }
@@ -154,9 +154,9 @@
     "boiler": [
       {
         "name": "Бойлер Atlantic Steatite Ego VM 080 D400S-1-BC 1200W",
-        "price": 8199,
-        "retail": 8199,
-        "count": 43,
+        "price": 8099,
+        "retail": 8099,
+        "count": 42,
         "url": "https://epicentrk.ua/ua/shop/boiler-atlantic-steatite-ego-vm-080-d400s-1-bc-1200w.html"
       },
       null,
