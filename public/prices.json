@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "city": "kiev",
   "source": "rabotniki.ua",
   "stats": {
@@ -143,7 +143,7 @@
       "min": 160,
       "max": 300,
       "unit": "м²",
-      "price": 220,
+      "price": 224,
       "name": "Поклейка шпалер",
       "cat": "pokleyka-oboev",
       "url": "https://www.rabotniki.ua/uk/pokleyka-oboev/kiev"
