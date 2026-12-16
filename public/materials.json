@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "source": "epicentrk.ua",
   "stats": {
     "found": 19,
@@ -16,19 +16,19 @@
         "url": "https://epicentrk.ua/ua/shop/laminat-king-floor-premium-line-v4-kf216-dub-vilnyus-32-as4-1380x193x8-mm.html"
       },
       {
-        "name": "Ламінат AGT Natura Ultra Line 4V Patara 33/АС5/8 мм (PRK214)",
-        "price": 616,
-        "retail": 616,
+        "name": "Ламінат SWISS KRONO Olympus Ares Oak 33/АС5/8 мм (D4904)",
+        "price": 621,
+        "retail": 621,
         "count": 60,
-        "url": "https://epicentrk.ua/ua/shop/laminat-agt-natura-line-ultra-4v-patara-33-as5-8-mm-prk214.html"
+        "url": "https://epicentrk.ua/ua/shop/laminat-swiss-krono-olympus-ares-oak-33-as5-8-mm-d4904.html"
       },
       null,
       {
-        "name": "Паркетна дошка Ekoparket білений дуб односмугова 725х180х14 мм (0,91 кв.м) Gray",
-        "price": 2423.08,
-        "retail": 2423.08,
+        "name": "Паркетна дошка Ekoparket дуб односмугова 1100х110х14 мм (0,84 кв.м) Strong",
+        "price": 2422.62,
+        "retail": 2422.62,
         "count": 59,
-        "url": "https://epicentrk.ua/ua/shop/parketnaya-doska-ekoparket-belenyy-dub-odnopolosnaya-725kh180kh14-mm-0-91-kv-m-gray.html"
+        "url": "https://epicentrk.ua/ua/shop/parketnaya-doska-ekoparket-dub-odnopolosnaya-1100kh110kh14-mm-0-84-kv-m-strong.html"
       }
     ],
     "tile": [
@@ -36,7 +36,7 @@
         "name": "Плитка Golden Tile Lofty ivory 4LA830 40х40 см",
         "price": 424.15,
         "retail": 424.15,
-        "count": 57,
+        "count": 59,
         "url": "https://epicentrk.ua/ua/shop/plytka-golden-tile-lofty-aivori-4la830-400kh400.html"
       },
       {
@@ -57,11 +57,11 @@
         "url": "https://epicentrk.ua/ua/shop/farba-akrylova-polifarb-diamond-2-hlybokyi-mat-bilyi-3-8-l.html"
       },
       {
-        "name": "Фарба фасадна силіконова Kompozit FACADE LUXE (база А) мат білий 4,2 кг",
-        "price": 33.03,
-        "retail": 1156,
+        "name": "Фарба інтер'єрна акрилова Kompozit ULTRAMATT NEO глибокий мат білий 14 кг",
+        "price": 30.23,
+        "retail": 1058,
         "count": 29,
-        "url": "https://epicentrk.ua/ua/shop/kraska-silikonovaya-kompozit-facade-luxe-baza-a-mat-belyy-4-2-kg.html"
+        "url": "https://epicentrk.ua/ua/shop/farba-interierna-akrylova-kompozit-ultramatt-neo-hlybokyi-mat-bilyi-14-kh.html"
       },
       null
     ],
@@ -70,7 +70,7 @@
         "name": "Шпалери вінілові на паперовій основі Слов'янські шпалери Соmfort Аккорд 9435-05 0,53x10,05",
         "price": 208,
         "retail": 208,
-        "count": 50,
+        "count": 52,
         "url": "https://epicentrk.ua/ua/shop/shpalery-vinilovi-na-paperovii-osnovi-slovianski-shpalery-somfort-akkord-9435-05-0-53x10-05-m.html"
       },
       {
@@ -111,28 +111,28 @@
     ],
     "entry": [
       {
-        "name": "Двері вхідні TEHNO DVERI з приварною ручкою металеві однолистові праві 860х1900 мм Мокрий ",
-        "price": 10731.28,
-        "retail": 10731.28,
-        "count": 31,
-        "url": "https://epicentrk.ua/ua/shop/mplc-dveri-vhidni-tehno-dveri-z-privarnou-ruckou-metalevi-odnolistovi-pravi-860-h-1900-mm-mokrij-asfal-t-1ef19a81-f390-6734-85e5-d97c4bb7a557.html"
+        "name": "Двері вхідні TEHNO DVERI з приварною ручкою металеві однолистові праві 780х2050 мм Мокрий ",
+        "price": 10616,
+        "retail": 10616,
+        "count": 32,
+        "url": "https://epicentrk.ua/ua/shop/mplc-dveri-vhidni-tehno-dveri-z-privarnou-ruckou-metalevi-odnolistovi-pravi-780h2050-mm-mokrij-asfal-t-1ef24b60-9d8a-6b74-a7bb-c3fdec1f411d.html"
       },
       null
     ],
     "radiators": [
       {
-        "name": "Радіатор сталевий Rhein Compact 22C 500x900",
-        "price": 4615.2,
-        "retail": 4615.2,
-        "count": 53,
-        "url": "https://epicentrk.ua/ua/shop/radiator-stalevyi-rhein-compact-22c-500x900.html"
+        "name": "Радіатор сталевий Evro-Termo 22VK 500x800",
+        "price": 4595,
+        "retail": 4595,
+        "count": 54,
+        "url": "https://epicentrk.ua/ua/shop/radiator-stalevyi-evro-termo-22vk-500x800.html"
       },
       {
-        "name": "Радіатор біметалічний 500/96 (bm96)",
-        "price": 4899,
-        "retail": 4899,
-        "count": 23,
-        "url": "https://epicentrk.ua/ua/shop/mplc-radiator-bimetalicnij-500-96-bm96-1f1c3109-ea82-602c-acdd-1d070b6339a8.html"
+        "name": "Радіатор біметалевий секційний Energo для опалення 500х96 мм (20261)",
+        "price": 5050,
+        "retail": 5050,
+        "count": 43,
+        "url": "https://epicentrk.ua/ua/shop/mplc-radiator-bimetalevij-sekcijnij-energo-dla-opalenna-500h96-mm-20261-1f10685f-84e2-6998-94c1-43b03d826328.html"
       }
     ],
     "decor": [
@@ -140,15 +140,15 @@
         "name": "Штукатурка декоративна Teknodeko Cizgili Короїд 25 кг Білий (25004616)",
         "price": 584,
         "retail": 584,
-        "count": 14,
+        "count": 15,
         "url": "https://epicentrk.ua/ua/shop/mplc-stukaturka-dekorativna-teknodeko-cizgili-koroid-25-kg-bilij-25004616-1f001c1f-2455-6130-a19f-930d300a9daa.html"
       },
       {
-        "name": "Венеціанська штукатурка моделювальна Feidal Veneciano 1 кг напівпрозорий",
-        "price": 1348,
-        "retail": 1348,
+        "name": "Венеціанська штукатурка моделювальна Dufa Gasbetonbeschichtung D10 7 кг білий",
+        "price": 1047,
+        "retail": 1047,
         "count": 7,
-        "url": "https://epicentrk.ua/ua/shop/venetsianskaya-shtukaturka-feidal-veneciano-1-kg.html"
+        "url": "https://epicentrk.ua/ua/shop/kraska-akrilovaya-dufa-gasbetonbeschichtung-d10-mat-belyy-7-kg.html"
       }
     ],
     "ac_unit": [
