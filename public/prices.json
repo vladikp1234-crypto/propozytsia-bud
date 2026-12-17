@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "city": "kiev",
   "source": "rabotniki.ua",
   "stats": {
@@ -23,7 +23,7 @@
       "min": 260,
       "max": 500,
       "unit": "м²",
-      "price": 394,
+      "price": 387,
       "name": "Машинна штукатурка стін",
       "cat": "shtukaturnye-raboty",
       "url": "https://www.rabotniki.ua/uk/shtukaturnye-raboty/kiev"
@@ -49,11 +49,11 @@
       "url": "https://www.rabotniki.ua/uk/chernovye-raboty-po-polu/kiev"
     },
     "tile": {
-      "count": 156,
+      "count": 157,
       "min": 700,
       "max": 1450,
       "unit": "м²",
-      "price": 989,
+      "price": 983,
       "name": "Укладання плитки на стіни",
       "cat": "plitochnye-raboty",
       "url": "https://www.rabotniki.ua/uk/plitochnye-raboty/kiev"
@@ -81,9 +81,9 @@
     "laminate": {
       "count": 85,
       "min": 250,
-      "max": 430,
+      "max": 450,
       "unit": "м²",
-      "price": 331,
+      "price": 334,
       "name": "Укладання ламінату",
       "cat": "napolnye-pokrytiya",
       "url": "https://www.rabotniki.ua/uk/napolnye-pokrytiya/kiev"
@@ -133,7 +133,7 @@
       "min": 500,
       "max": 1000,
       "unit": "м²",
-      "price": 729,
+      "price": 723,
       "name": "Монтаж перегородок",
       "cat": "montazh-gipsokartona",
       "url": "https://www.rabotniki.ua/uk/montazh-gipsokartona/kiev"

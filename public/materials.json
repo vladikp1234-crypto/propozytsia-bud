@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "source": "epicentrk.ua",
   "stats": {
     "found": 19,
@@ -9,11 +9,11 @@
   "cats": {
     "floorcover": [
       {
-        "name": "Ламінат King Floor Premium Line V4 дуб вільнюс 32/АС4/8 мм (KF216)",
+        "name": "Ламінат King Floor Premium Line V4 KF222 дуб більбао 32/АС4/8 мм (D50524)",
         "price": 509.93,
         "retail": 509.93,
         "count": 57,
-        "url": "https://epicentrk.ua/ua/shop/laminat-king-floor-premium-line-v4-kf216-dub-vilnyus-32-as4-1380x193x8-mm.html"
+        "url": "https://epicentrk.ua/ua/shop/laminat-swiss-krono-premium-line-v4-kf222-dub-bilbao-32-as4-8-mm-d50524.html"
       },
       {
         "name": "Ламінат SWISS KRONO Olympus Ares Oak 33/АС5/8 мм (D4904)",
@@ -33,18 +33,18 @@
     ],
     "tile": [
       {
-        "name": "Плитка Golden Tile Lofty ivory 4LA830 40х40 см",
-        "price": 424.15,
-        "retail": 424.15,
+        "name": "Плитка Golden Tile Harmony gray HR2051 30х60 см",
+        "price": 423.2,
+        "retail": 423.2,
         "count": 59,
-        "url": "https://epicentrk.ua/ua/shop/plytka-golden-tile-lofty-aivori-4la830-400kh400.html"
+        "url": "https://epicentrk.ua/ua/shop/plitka-golden-tile-harmony-seryy-hr2051-30kh60.html"
       },
       {
-        "name": "Плитка Cersanit Pinewood light gray 18,5x59,8 см",
-        "price": 559,
-        "retail": 559,
+        "name": "Плитка Cersanit Olimpia mix structure glossy 29,7x60 см",
+        "price": 549,
+        "retail": 549,
         "count": 56,
-        "url": "https://epicentrk.ua/ua/shop/plitka-cersanit-pinevud-svetlo-seraya-18-5x59-8.html"
+        "url": "https://epicentrk.ua/ua/shop/plytka-opoczno-olimpiia-miks-strukturna-hlossi-30x60.html"
       },
       null
     ],
@@ -57,34 +57,34 @@
         "url": "https://epicentrk.ua/ua/shop/farba-akrylova-polifarb-diamond-2-hlybokyi-mat-bilyi-3-8-l.html"
       },
       {
-        "name": "Фарба інтер'єрна акрилова Kompozit ULTRAMATT NEO глибокий мат білий 14 кг",
-        "price": 30.23,
-        "retail": 1058,
-        "count": 29,
-        "url": "https://epicentrk.ua/ua/shop/farba-interierna-akrylova-kompozit-ultramatt-neo-hlybokyi-mat-bilyi-14-kh.html"
+        "name": "Фарба латексна водоемульсійна Kompozit Interior 7 (база А) мат білий 7 кг",
+        "price": 35.86,
+        "retail": 1255,
+        "count": 32,
+        "url": "https://epicentrk.ua/ua/shop/kraska-interernaya-kompozit-interior-7-baza-a-7-kg-.html"
       },
       null
     ],
     "wallpaper": [
       {
         "name": "Шпалери вінілові на паперовій основі Слов'янські шпалери Соmfort Аккорд 9435-05 0,53x10,05",
-        "price": 208,
-        "retail": 208,
-        "count": 52,
+        "price": 207.6,
+        "retail": 207.6,
+        "count": 51,
         "url": "https://epicentrk.ua/ua/shop/shpalery-vinilovi-na-paperovii-osnovi-slovianski-shpalery-somfort-akkord-9435-05-0-53x10-05-m.html"
       },
       {
-        "name": "Шпалери вінілові на флізеліновій основі Sintra BASICS, MACRAME UNI 454602 0,53x10,05 м",
-        "price": 533,
-        "retail": 533,
+        "name": "Шпалери вінілові на флізеліновій основі Sintra Carat UNI 507643 1,06x10,05 м",
+        "price": 531,
+        "retail": 531,
         "count": 30,
-        "url": "https://epicentrk.ua/ua/shop/oboi-vinilovye-na-flizelinovoy-osnove-sintra-basics-macrame-uni-454602-0-53x10-05-m.html"
+        "url": "https://epicentrk.ua/ua/shop/shpalery-vinilovi-na-flizelinovii-osnovi-sintra-carat-uni-507643-1-06x10-05-m.html"
       },
       null
     ],
     "doors": [
       {
-        "name": "Дверне полотно без коробки ОМіС L 03 ПО 800 мм дуб світло-сірий",
+        "name": "Дверне полотно без коробки ОМіС Лого 03 ПО 800 мм дуб світло-сірий",
         "price": 2776,
         "retail": 2776,
         "count": 10,
@@ -111,28 +111,28 @@
     ],
     "entry": [
       {
-        "name": "Двері вхідні TEHNO DVERI з приварною ручкою металеві однолистові праві 780х2050 мм Мокрий ",
-        "price": 10616,
-        "retail": 10616,
+        "name": "Двері вхідні TEHNO DVERI з приварною ручкою металеві однолистові ліві 680х1900 мм Мокрий а",
+        "price": 10731,
+        "retail": 10731,
         "count": 32,
-        "url": "https://epicentrk.ua/ua/shop/mplc-dveri-vhidni-tehno-dveri-z-privarnou-ruckou-metalevi-odnolistovi-pravi-780h2050-mm-mokrij-asfal-t-1ef24b60-9d8a-6b74-a7bb-c3fdec1f411d.html"
+        "url": "https://epicentrk.ua/ua/shop/mplc-dveri-vhidni-tehno-dveri-z-privarnou-ruckou-metalevi-odnolistovi-livi-680h1900-mm-mokrij-asfal-t-1ef2d809-8131-6d2a-ba93-d7c606d1e017.html"
       },
       null
     ],
     "radiators": [
       {
-        "name": "Радіатор сталевий Evro-Termo 22VK 500x800",
-        "price": 4595,
-        "retail": 4595,
-        "count": 54,
-        "url": "https://epicentrk.ua/ua/shop/radiator-stalevyi-evro-termo-22vk-500x800.html"
+        "name": "Радіатор сталевий Rhein Compact 22C 500x900",
+        "price": 4615.2,
+        "retail": 4615.2,
+        "count": 57,
+        "url": "https://epicentrk.ua/ua/shop/radiator-stalevyi-rhein-compact-22c-500x900.html"
       },
       {
-        "name": "Радіатор біметалевий секційний Energo для опалення 500х96 мм (20261)",
-        "price": 5050,
-        "retail": 5050,
-        "count": 43,
-        "url": "https://epicentrk.ua/ua/shop/mplc-radiator-bimetalevij-sekcijnij-energo-dla-opalenna-500h96-mm-20261-1f10685f-84e2-6998-94c1-43b03d826328.html"
+        "name": "Радиатор біметалевий Mirado 500/96 8 секц. (37777996)",
+        "price": 5412,
+        "retail": 5412,
+        "count": 46,
+        "url": "https://epicentrk.ua/ua/shop/mplc-radiator-bimetalevij-mirado-500-96-8-sekc-37777996-1f1ab84e-6d4c-6d76-909e-b3b295de0a17.html"
       }
     ],
     "decor": [
