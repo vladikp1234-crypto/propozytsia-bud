@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "city": "kiev",
   "source": "rabotniki.ua",
   "stats": {
@@ -13,7 +13,7 @@
       "min": 250,
       "max": 570,
       "unit": "м²",
-      "price": 414,
+      "price": 411,
       "name": "Ручна Маякова штукатурка (до 2 см)",
       "cat": "shtukaturnye-raboty",
       "url": "https://www.rabotniki.ua/uk/shtukaturnye-raboty/kiev"
@@ -43,17 +43,17 @@
       "min": 250,
       "max": 600,
       "unit": "м²",
-      "price": 411,
+      "price": 410,
       "name": "Цементно-піщана стяжка до 5 см",
       "cat": "chernovye-raboty-po-polu",
       "url": "https://www.rabotniki.ua/uk/chernovye-raboty-po-polu/kiev"
     },
     "tile": {
-      "count": 159,
+      "count": 160,
       "min": 700,
       "max": 1450,
       "unit": "м²",
-      "price": 1003,
+      "price": 1016,
       "name": "Укладання плитки на стіни",
       "cat": "plitochnye-raboty",
       "url": "https://www.rabotniki.ua/uk/plitochnye-raboty/kiev"
@@ -73,17 +73,17 @@
       "min": 150,
       "max": 320,
       "unit": "м²",
-      "price": 221,
+      "price": 219,
       "name": "Фарбування стін",
       "cat": "malyarnye-raboty",
       "url": "https://www.rabotniki.ua/uk/malyarnye-raboty/kiev"
     },
     "laminate": {
       "count": 86,
-      "min": 250,
+      "min": 220,
       "max": 460,
       "unit": "м²",
-      "price": 342,
+      "price": 335,
       "name": "Укладання ламінату",
       "cat": "napolnye-pokrytiya",
       "url": "https://www.rabotniki.ua/uk/napolnye-pokrytiya/kiev"
@@ -123,13 +123,13 @@
       "min": 850,
       "max": 1600,
       "unit": "м²",
-      "price": 1179,
+      "price": 1144,
       "name": "Утеплення фасаду",
       "cat": "fasadnye-raboty",
       "url": "https://www.rabotniki.ua/uk/fasadnye-raboty/kiev"
     },
     "gk_partition": {
-      "count": 103,
+      "count": 102,
       "min": 500,
       "max": 1000,
       "unit": "м²",

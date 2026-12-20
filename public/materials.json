@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "source": "epicentrk.ua",
   "stats": {
     "found": 19,
@@ -9,11 +9,11 @@
   "cats": {
     "floorcover": [
       {
-        "name": "Ламінат King Floor Premium Line V4 KF222 дуб більбао 32/АС4/8 мм (D50524)",
-        "price": 510,
-        "retail": 510,
-        "count": 58,
-        "url": "https://epicentrk.ua/ua/shop/laminat-swiss-krono-premium-line-v4-kf222-dub-bilbao-32-as4-8-mm-d50524.html"
+        "name": "Ламінат King Floor Premium Line V4 дуб квебек 32/АС4/8 мм (KF211)",
+        "price": 509.93,
+        "retail": 509.93,
+        "count": 57,
+        "url": "https://epicentrk.ua/ua/shop/laminat-king-floor-premium-line-kf211-dub-kvebek-32-as4.html"
       },
       {
         "name": "Ламінат SWISS KRONO Olympus Hermes Elm 33/АС5/8 мм (D3710)",
@@ -33,18 +33,18 @@
     ],
     "tile": [
       {
-        "name": "Плитка Golden Tile Doha light beige 57V051 30x60 см",
-        "price": 467.2,
-        "retail": 467.2,
+        "name": "Плитка Golden Tile Rockstone dark grey matte RSП800 40x40 см",
+        "price": 463.2,
+        "retail": 463.2,
         "count": 57,
-        "url": "https://epicentrk.ua/ua/shop/plytka-golden-tile-doha-svitlo-bezhevyi-57v051-300x600.html"
+        "url": "https://epicentrk.ua/ua/shop/plytka-golden-tile-rockstone-dark-grey-matte-rsp800-40x40-sm.html"
       },
       {
-        "name": "Плитка Cersanit Yasmina cream 18,5х59,8 см",
+        "name": "Плитка Cersanit Yasmina brown 18,5х59,8 см",
         "price": 559,
         "retail": 559,
         "count": 56,
-        "url": "https://epicentrk.ua/ua/shop/plitka-opoczno-yasmina-krem-18-5kh59-8-.html"
+        "url": "https://epicentrk.ua/ua/shop/plitka-opoczno-yasmina-braun-18-5kh59-8-.html"
       },
       null
     ],
@@ -57,27 +57,27 @@
         "url": "https://epicentrk.ua/ua/shop/farba-akrylova-polifarb-diamond-2-hlybokyi-mat-bilyi-3-8-l.html"
       },
       {
-        "name": "Фарба латексна водоемульсійна Kompozit Interior 7 (база А) мат білий 7 кг",
-        "price": 38.67,
-        "retail": 1353.6,
-        "count": 31,
-        "url": "https://epicentrk.ua/ua/shop/kraska-interernaya-kompozit-interior-7-baza-a-7-kg-.html"
+        "name": "Емаль поліуретанова Kompozit ELIT RAL 7024 графіт шовковистий мат 2,5 л",
+        "price": 34.23,
+        "retail": 1198,
+        "count": 30,
+        "url": "https://epicentrk.ua/ua/shop/emal-poliuretanova-kompozit-elit-ral-7024-hrafit-shovkovystyi-mat-2-5-l.html"
       },
       null
     ],
     "wallpaper": [
       {
-        "name": "Шпалери паперові вологостійкі Континент Мармур Сірий/Блакитний (2233)",
-        "price": 221,
-        "retail": 221,
+        "name": "Шпалери вінілові на паперовій основі Слов'янські шпалери Соmfort Аккорд 9435-05 0,53x10,05",
+        "price": 207.6,
+        "retail": 207.6,
         "count": 51,
-        "url": "https://epicentrk.ua/ua/shop/mplc-spaleri-paperovi-vologostijki-kontinent-marmur-sirij-blakitnij-2233-1eeef47b-16cc-6b1c-a14b-cd231e74f016.html"
+        "url": "https://epicentrk.ua/ua/shop/shpalery-vinilovi-na-paperovii-osnovi-slovianski-shpalery-somfort-akkord-9435-05-0-53x10-05-m.html"
       },
       {
         "name": "Шпалери вінілові на флізеліновій основі Sintra BASICS, MACRAME UNI 454602 0,53x10,05 м",
         "price": 533,
         "retail": 533,
-        "count": 30,
+        "count": 33,
         "url": "https://epicentrk.ua/ua/shop/oboi-vinilovye-na-flizelinovoy-osnove-sintra-basics-macrame-uni-454602-0-53x10-05-m.html"
       },
       null
@@ -111,11 +111,11 @@
     ],
     "entry": [
       {
-        "name": "Двері вхідні TEHNO DVERI з приварною ручкою металеві однолистові ліві 680х1900 мм Мокрий а",
-        "price": 10731,
-        "retail": 10731,
-        "count": 38,
-        "url": "https://epicentrk.ua/ua/shop/mplc-dveri-vhidni-tehno-dveri-z-privarnou-ruckou-metalevi-odnolistovi-livi-680h1900-mm-mokrij-asfal-t-1ef2d809-8131-6d2a-ba93-d7c606d1e017.html"
+        "name": "Двері вхідні TEHNO DVERI з приварною ручкою металеві однолистові праві 860х1900 мм Мокрий ",
+        "price": 10731.28,
+        "retail": 10731.28,
+        "count": 37,
+        "url": "https://epicentrk.ua/ua/shop/mplc-dveri-vhidni-tehno-dveri-z-privarnou-ruckou-metalevi-odnolistovi-pravi-860-h-1900-mm-mokrij-asfal-t-1ef19a81-f390-6734-85e5-d97c4bb7a557.html"
       },
       null
     ],
@@ -144,11 +144,11 @@
         "url": "https://epicentrk.ua/ua/shop/mplc-stukaturka-dekorativna-teknodeko-cizgili-koroid-25-kg-bilij-25004616-1f001c1f-2455-6130-a19f-930d300a9daa.html"
       },
       {
-        "name": "Венеціанська штукатурка моделювальна Dufa Gasbetonbeschichtung D10 7 кг білий",
-        "price": 1047,
-        "retail": 1047,
+        "name": "Венеціанська штукатурка моделювальна Feidal Veneciano 1 кг напівпрозорий",
+        "price": 1348,
+        "retail": 1348,
         "count": 7,
-        "url": "https://epicentrk.ua/ua/shop/kraska-akrilovaya-dufa-gasbetonbeschichtung-d10-mat-belyy-7-kg.html"
+        "url": "https://epicentrk.ua/ua/shop/venetsianskaya-shtukaturka-feidal-veneciano-1-kg.html"
       }
     ],
     "ac_unit": [
