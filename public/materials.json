@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "source": "epicentrk.ua",
   "stats": {
     "found": 19,
@@ -9,35 +9,35 @@
   "cats": {
     "floorcover": [
       {
-        "name": "Ламінат King Floor Premium Line V4 KF224 дуб неаполь 32/АС4/8 мм (D4608)",
+        "name": "Ламінат King Floor Premium Line V4 дуб квебек 32/АС4/8 мм (KF211)",
         "price": 509.93,
         "retail": 509.93,
         "count": 57,
-        "url": "https://epicentrk.ua/ua/shop/laminat-swiss-krono-premium-line-v4-kf224-dub-neapol-32-as4-8-mm-d4608.html"
+        "url": "https://epicentrk.ua/ua/shop/laminat-king-floor-premium-line-kf211-dub-kvebek-32-as4.html"
       },
       {
-        "name": "Ламінат SWISS KRONO Olympus Hermes Elm 33/АС5/8 мм (D3710)",
-        "price": 621,
-        "retail": 621,
+        "name": "Ламінат AGT Natura Ultra Line 4V Patara 33/АС5/8 мм (PRK214)",
+        "price": 616,
+        "retail": 616,
         "count": 60,
-        "url": "https://epicentrk.ua/ua/shop/laminat-swiss-krono-olympus-hermes-elm-33-as5-8-mm-d3710.html"
+        "url": "https://epicentrk.ua/ua/shop/laminat-agt-natura-line-ultra-4v-patara-33-as5-8-mm-prk214.html"
       },
       null,
       {
-        "name": "Паркетна дошка Ekoparket дуб односмугова 1100х110х14 мм (0,84 кв.м) Strong",
-        "price": 2422.62,
-        "retail": 2422.62,
-        "count": 59,
-        "url": "https://epicentrk.ua/ua/shop/parketnaya-doska-ekoparket-dub-odnopolosnaya-1100kh110kh14-mm-0-84-kv-m-strong.html"
+        "name": "Паркетна дошка Floor`360 Дуб Finale Live Matt lacquer white 3-смугова Лак",
+        "price": 2448,
+        "retail": 2448,
+        "count": 52,
+        "url": "https://epicentrk.ua/ua/shop/mplc-parketna-doska-floor-360-dub-finale-live-matt-lacquer-white-3-smugova-lak-1f0ec98a-cc39-6c58-8237-79856ed7d20b.html"
       }
     ],
     "tile": [
       {
-        "name": "Плитка Golden Tile Rockstone dark grey matte RSП800 40x40 см",
-        "price": 465,
-        "retail": 465,
-        "count": 58,
-        "url": "https://epicentrk.ua/ua/shop/plytka-golden-tile-rockstone-dark-grey-matte-rsp800-40x40-sm.html"
+        "name": "Плитка Golden Tile Lounge Grey LG2051 30x60 см",
+        "price": 486.75,
+        "retail": 486.75,
+        "count": 57,
+        "url": "https://epicentrk.ua/ua/shop/plytka-golden-tile-lounge-ciryi-lg2051-30x60.html"
       },
       {
         "name": "Плитка Cersanit Yasmina brown 18,5х59,8 см",
@@ -50,16 +50,16 @@
     ],
     "paint": [
       {
-        "name": "Фарба акрилова Polifarb DIAMOND 2 глибокий мат білий 3,8 кг",
-        "price": 28.29,
-        "retail": 990,
-        "count": 16,
-        "url": "https://epicentrk.ua/ua/shop/farba-akrylova-polifarb-diamond-2-hlybokyi-mat-bilyi-3-8-l.html"
+        "name": "Фарба Polifarb акрилова для бетонних та цементних підлог, паркінгів Акрилбет сірий мат 3 к",
+        "price": 27.83,
+        "retail": 974,
+        "count": 18,
+        "url": "https://epicentrk.ua/ua/shop/farba-polifarb-akrylova-dlia-betonnykh-ta-tsementnykh-pidloh-parkinhiv-akrylbet-siryi-mat-3-kh.html"
       },
       {
         "name": "Емаль поліуретанова Kompozit ELIT RAL 7024 графіт шовковистий мат 2,5 л",
-        "price": 35.63,
-        "retail": 1247,
+        "price": 38.46,
+        "retail": 1346,
         "count": 30,
         "url": "https://epicentrk.ua/ua/shop/emal-poliuretanova-kompozit-elit-ral-7024-hrafit-shovkovystyi-mat-2-5-l.html"
       },
@@ -68,9 +68,9 @@
     "wallpaper": [
       {
         "name": "Шпалери вінілові на паперовій основі миючі під камінь 0,53x10,05 м Коричневий (5792-02)",
-        "price": 205,
-        "retail": 205,
-        "count": 53,
+        "price": 199,
+        "retail": 199,
+        "count": 50,
         "url": "https://epicentrk.ua/ua/shop/mplc-spaleri-vinilovi-na-paperovij-osnovi-miuci-pid-kamin-0-53x10-05-m-koricnevij-5792-02-1f0537fe-d6ba-69ba-82d7-7b9daf5e4546.html"
       },
       {
@@ -84,11 +84,11 @@
     ],
     "doors": [
       {
-        "name": "Дверне полотно без коробки ОМіС Лого 03 ПО 800 мм дуб світло-сірий",
+        "name": "Дверне полотно ОМіС Лого 03 ПО 700 мм дуб світло-сірий",
         "price": 2753.6,
         "retail": 2753.6,
         "count": 11,
-        "url": "https://epicentrk.ua/ua/shop/dvernoe-polotno-omis-lego-03-po-800-mm-dub-svetlo-seryy.html"
+        "url": "https://epicentrk.ua/ua/shop/dvernoe-polotno-omis-lego-03-po-700-mm-dub-svetlo-seryy.html"
       },
       null,
       {
@@ -102,9 +102,9 @@
     "plinth": [
       {
         "name": "Плінтус МДФ Classen CASAline чорний 75x15x2400 мм",
-        "price": 292.5,
-        "retail": 292.5,
-        "count": 51,
+        "price": 293,
+        "retail": 293,
+        "count": 50,
         "url": "https://epicentrk.ua/ua/shop/plintus-mdf-classen-casaline-chornyi-75x15x2400-mm.html"
       },
       null
@@ -112,20 +112,20 @@
     "entry": [
       {
         "name": "Двері вхідні TEHNO DVERI з приварною ручкою металеві однолистові праві 680х2000 мм Мокрий ",
-        "price": 10731,
-        "retail": 10731,
-        "count": 38,
+        "price": 10731.28,
+        "retail": 10731.28,
+        "count": 37,
         "url": "https://epicentrk.ua/ua/shop/mplc-dveri-vhidni-tehno-dveri-z-privarnou-ruckou-metalevi-odnolistovi-pravi-680h2000-mm-mokrij-asfal-t-1ef24b60-9d76-6f7a-8a3c-c3fdec1f411d.html"
       },
       null
     ],
     "radiators": [
       {
-        "name": "Радіатор сталевий Evro-Termo 22VK 500x800",
-        "price": 4595,
-        "retail": 4595,
-        "count": 54,
-        "url": "https://epicentrk.ua/ua/shop/radiator-stalevyi-evro-termo-22vk-500x800.html"
+        "name": "Радіатор сталевий Evro-Termo 22K 300x1200",
+        "price": 4041.8,
+        "retail": 4041.8,
+        "count": 55,
+        "url": "https://epicentrk.ua/ua/shop/radiator-stalevyi-evro-termo-22k-300x1200.html"
       },
       {
         "name": "Радіатор біметалевий JL PREMIUM 500/100 6 секцій (JLPR50106)",
@@ -140,14 +140,14 @@
         "name": "Штукатурка декоративна Teknodeko Cizgili Короїд 25 кг Білий (25004616)",
         "price": 584,
         "retail": 584,
-        "count": 13,
+        "count": 15,
         "url": "https://epicentrk.ua/ua/shop/mplc-stukaturka-dekorativna-teknodeko-cizgili-koroid-25-kg-bilij-25004616-1f001c1f-2455-6130-a19f-930d300a9daa.html"
       },
       {
         "name": "Венеціанська штукатурка COLORINA FRESCO VENEZIANO з ефектом мармуру 1 кг",
-        "price": 1054,
-        "retail": 1054,
-        "count": 8,
+        "price": 1060,
+        "retail": 1060,
+        "count": 7,
         "url": "https://epicentrk.ua/ua/shop/venetsianska-shtukaturka-colorina-fresco-veneziano-z-efektom-marmuru-1-kh.html"
       }
     ],
@@ -164,11 +164,11 @@
     ],
     "boiler": [
       {
-        "name": "Бойлер Atlantic O'PRO PC 15 S",
-        "price": 7999,
-        "retail": 7999,
+        "name": "Бойлер Atlantic Steatite Ego VM 080 D400S-1-BC 1200W",
+        "price": 8199,
+        "retail": 8199,
         "count": 41,
-        "url": "https://epicentrk.ua/ua/shop/boyler-atlantic-o-pro-pc-15-s.html"
+        "url": "https://epicentrk.ua/ua/shop/boiler-atlantic-steatite-ego-vm-080-d400s-1-bc-1200w.html"
       },
       null,
       null
