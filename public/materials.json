@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "source": "epicentrk.ua",
   "stats": {
-    "found": 18,
-    "missed": 14,
+    "found": 19,
+    "missed": 13,
     "total": 32
   },
   "cats": {
     "floorcover": [
       {
-        "name": "Ламінат King Floor Premium Line V4 дуб квебек 32/АС4/8 мм (KF211)",
-        "price": 509.93,
-        "retail": 509.93,
+        "name": "Ламінат SWISS KRONO Promo V4 дуб санторіні 32/АС4/8 мм",
+        "price": 518.61,
+        "retail": 518.61,
         "count": 57,
-        "url": "https://epicentrk.ua/ua/shop/laminat-king-floor-premium-line-kf211-dub-kvebek-32-as4.html"
+        "url": "https://epicentrk.ua/ua/shop/laminat-swiss-krono-promo-v4-dub-santorini-32-as4-8-mm.html"
       },
       {
-        "name": "Ламінат AGT Natura Ultra Line 4V Patara 33/АС5/8 мм (PRK214)",
-        "price": 603,
-        "retail": 603,
+        "name": "Ламінат AGT Natura Ultra Line 4V Silyon Oak 33/АС5/8 мм (PRK206)",
+        "price": 616,
+        "retail": 616,
         "count": 60,
-        "url": "https://epicentrk.ua/ua/shop/laminat-agt-natura-line-ultra-4v-patara-33-as5-8-mm-prk214.html"
+        "url": "https://epicentrk.ua/ua/shop/laminat-agt-natura-line-ultra-4v-silyon-oak-33-as5-8-mm-prk206.html"
       },
       null,
       {
-        "name": "Паркетна дошка Floor`360 Дуб Finale Live Matt lacquer white 3-смугова Лак",
-        "price": 2448,
-        "retail": 2448,
+        "name": "Паркетна дошка Ekoparket дуб Household трисмугова 1092х207х14 мм (1,58 кв.м)",
+        "price": 2432,
+        "retail": 2432,
         "count": 52,
-        "url": "https://epicentrk.ua/ua/shop/mplc-parketna-doska-floor-360-dub-finale-live-matt-lacquer-white-3-smugova-lak-1f0ec98a-cc39-6c58-8237-79856ed7d20b.html"
+        "url": "https://epicentrk.ua/ua/shop/parketnaya-doska-ekoparket-dub-household-trekhpolosnaya-1092kh207kh14-mm-1-58-kv-m.html"
       }
     ],
     "tile": [
       {
-        "name": "Плитка Golden Tile Marble Story white MS0870 40x40 см",
-        "price": 459,
-        "retail": 459,
-        "count": 57,
-        "url": "https://epicentrk.ua/ua/shop/plytka-golden-tile-marble-story-white-ms0870-40x40-sm.html"
+        "name": "Плитка Golden Tile Stone Story beige SY1830 40x40 см",
+        "price": 457,
+        "retail": 457,
+        "count": 56,
+        "url": "https://epicentrk.ua/ua/shop/plytka-golden-tile-stone-story-bezhevyi-sy1830-40x40.html"
       },
       {
-        "name": "Плитка Cersanit Yasmina beige 18,5х59,8 см",
-        "price": 559,
-        "retail": 559,
-        "count": 57,
-        "url": "https://epicentrk.ua/ua/shop/plitka-opoczno-yasmina-bezh-18-5kh59-8-.html"
+        "name": "Плитка Cersanit Lukas White 59,8x29,8 см",
+        "price": 558,
+        "retail": 558,
+        "count": 58,
+        "url": "https://epicentrk.ua/ua/shop/plitka-cersanit-lukas-white-59-8x29-8.html"
       },
       null
     ],
@@ -57,38 +57,38 @@
         "url": "https://epicentrk.ua/ua/shop/farba-polifarb-akrylova-dlia-betonnykh-ta-tsementnykh-pidloh-parkinhiv-akrylbet-siryi-mat-3-kh.html"
       },
       {
-        "name": "Фарба інтер'єрна акрилова латексна водоемульсійна Kompozit INTERIOR 8 шовковистий мат Ранк",
-        "price": 40.13,
-        "retail": 1404.4,
+        "name": "Емаль поліуретанова Kompozit ELIT RAL 7024 графіт шовковистий мат 2,5 л",
+        "price": 35.43,
+        "retail": 1240,
         "count": 29,
-        "url": "https://epicentrk.ua/ua/shop/farba-interierna-akrylova-lateksna-vodoemulsiina-kompozit-interior-8-shovkovystyi-mat-rankovyi-serpanok-ev-350-2-7-l.html"
+        "url": "https://epicentrk.ua/ua/shop/emal-poliuretanova-kompozit-elit-ral-7024-hrafit-shovkovystyi-mat-2-5-l.html"
       },
       null
     ],
     "wallpaper": [
       {
-        "name": "Шпалери вінілові на паперовій основі Слов'янські шпалери Соmfort Аккорд 2 9436-05 0,53x10,",
-        "price": 207.6,
-        "retail": 207.6,
-        "count": 51,
-        "url": "https://epicentrk.ua/ua/shop/shpalery-vinilovi-na-paperovii-osnovi-slovianski-shpalery-somfort-akkord-2-9436-05-0-53x10-05-m.html"
+        "name": "Шпалери вінілові на паперовій основі миючі під камінь 0,53x10,05 м Коричневий (5792-02)",
+        "price": 205,
+        "retail": 205,
+        "count": 50,
+        "url": "https://epicentrk.ua/ua/shop/mplc-spaleri-vinilovi-na-paperovij-osnovi-miuci-pid-kamin-0-53x10-05-m-koricnevij-5792-02-1f0537fe-d6ba-69ba-82d7-7b9daf5e4546.html"
       },
       {
-        "name": "Шпалери вінілові на флізеліновій основі Sintra BASICS, MACRAME UNI 454602 0,53x10,05 м",
-        "price": 533,
-        "retail": 533,
+        "name": "Шпалери вінілові на флізеліновій основі Sintra Carat 507544 1,06x10,05 м",
+        "price": 569.5,
+        "retail": 569.5,
         "count": 31,
-        "url": "https://epicentrk.ua/ua/shop/oboi-vinilovye-na-flizelinovoy-osnove-sintra-basics-macrame-uni-454602-0-53x10-05-m.html"
+        "url": "https://epicentrk.ua/ua/shop/shpalery-vinilovi-na-flizelinovii-osnovi-sintra-carat-507544-1-06x10-05-m.html"
       },
       null
     ],
     "doors": [
       {
-        "name": "Дверне полотно ОМіС Лого 03 ПО 700 мм дуб світло-сірий",
+        "name": "Дверне полотно без коробки ОМіС Лого 03 ПО 800 мм дуб світло-сірий",
         "price": 2753.6,
         "retail": 2753.6,
         "count": 11,
-        "url": "https://epicentrk.ua/ua/shop/dvernoe-polotno-omis-lego-03-po-700-mm-dub-svetlo-seryy.html"
+        "url": "https://epicentrk.ua/ua/shop/dvernoe-polotno-omis-lego-03-po-800-mm-dub-svetlo-seryy.html"
       },
       null,
       {
@@ -101,11 +101,11 @@
     ],
     "plinth": [
       {
-        "name": "Плінтус МДФ Classen CASAline чорний 75x15x2400 мм",
+        "name": "Плінтус МДФ Cezar 371 каскадія 80x13x2200 мм",
         "price": 293,
         "retail": 293,
         "count": 50,
-        "url": "https://epicentrk.ua/ua/shop/plintus-mdf-classen-casaline-chornyi-75x15x2400-mm.html"
+        "url": "https://epicentrk.ua/ua/shop/plintus-mdf-cezar-371-kaskadiia-80x13x2200-mm.html"
       },
       null
     ],
@@ -122,16 +122,16 @@
     "radiators": [
       {
         "name": "Радіатор сталевий TERRA Teknik 22 500x1000",
-        "price": 4237,
-        "retail": 4237,
-        "count": 55,
+        "price": 4589.1,
+        "retail": 4589.1,
+        "count": 53,
         "url": "https://epicentrk.ua/ua/shop/radiator-stalnoy-terra-teknik-22-500x1000.html"
       },
       {
         "name": "Радиатор біметалевий Mirado 500/96 8 секц. (37777996)",
         "price": 5520,
         "retail": 5520,
-        "count": 41,
+        "count": 39,
         "url": "https://epicentrk.ua/ua/shop/mplc-radiator-bimetalevij-mirado-500-96-8-sekc-37777996-1f1ab84e-6d4c-6d76-909e-b3b295de0a17.html"
       }
     ],
@@ -145,10 +145,21 @@
       },
       {
         "name": "Венеціанська штукатурка моделювальна Feidal Veneciano 1 кг напівпрозорий",
-        "price": 1198,
-        "retail": 1198,
-        "count": 6,
+        "price": 1348,
+        "retail": 1348,
+        "count": 5,
         "url": "https://epicentrk.ua/ua/shop/venetsianskaya-shtukaturka-feidal-veneciano-1-kg.html"
+      }
+    ],
+    "ac_unit": [
+      null,
+      null,
+      {
+        "name": "Кондиціонер Daikin Emura FTXJ20AS9/RXJ20A9 Сріблястий",
+        "price": 99965,
+        "retail": 99965,
+        "count": 36,
+        "url": "https://epicentrk.ua/ua/shop/mplc-kondicioner-daikin-emura-ftxj20as9-rxj20a9-sriblastij-1f1c9524-5f25-6d38-89d1-a5c3e2cf4f16.html"
       }
     ],
     "boiler": [
