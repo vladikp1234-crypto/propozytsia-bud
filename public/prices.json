@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "city": "kiev",
   "source": "rabotniki.ua",
   "stats": {
@@ -49,11 +49,11 @@
       "url": "https://www.rabotniki.ua/uk/chernovye-raboty-po-polu/kiev"
     },
     "tile": {
-      "count": 160,
+      "count": 161,
       "min": 550,
       "max": 1450,
       "unit": "м²",
-      "price": 1010,
+      "price": 1002,
       "name": "Укладання плитки на стіни",
       "cat": "plitochnye-raboty",
       "url": "https://www.rabotniki.ua/uk/plitochnye-raboty/kiev"
@@ -113,7 +113,7 @@
       "min": 210,
       "max": 430,
       "unit": "м²",
-      "price": 338,
+      "price": 336,
       "name": "Укладання металочерепиці",
       "cat": "krovelnye-raboty",
       "url": "https://www.rabotniki.ua/uk/krovelnye-raboty/kiev"
@@ -133,7 +133,7 @@
       "min": 500,
       "max": 1000,
       "unit": "м²",
-      "price": 737,
+      "price": 738,
       "name": "Монтаж перегородок",
       "cat": "montazh-gipsokartona",
       "url": "https://www.rabotniki.ua/uk/montazh-gipsokartona/kiev"
@@ -143,7 +143,7 @@
       "min": 180,
       "max": 330,
       "unit": "м²",
-      "price": 243,
+      "price": 247,
       "name": "Поклейка шпалер",
       "cat": "pokleyka-oboev",
       "url": "https://www.rabotniki.ua/uk/pokleyka-oboev/kiev"
