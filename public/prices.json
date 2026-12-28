@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "city": "kiev",
   "source": "rabotniki.ua",
   "stats": {
@@ -33,7 +33,7 @@
       "min": 25,
       "max": 60,
       "unit": "м²",
-      "price": 45,
+      "price": 44,
       "name": "Грунтовка стін, стелі (1 шар) під штукатурку",
       "cat": "shtukaturnye-raboty",
       "url": "https://www.rabotniki.ua/uk/shtukaturnye-raboty/kiev"
@@ -43,7 +43,7 @@
       "min": 250,
       "max": 600,
       "unit": "м²",
-      "price": 408,
+      "price": 411,
       "name": "Цементно-піщана стяжка до 5 см",
       "cat": "chernovye-raboty-po-polu",
       "url": "https://www.rabotniki.ua/uk/chernovye-raboty-po-polu/kiev"
@@ -53,7 +53,7 @@
       "min": 550,
       "max": 1450,
       "unit": "м²",
-      "price": 1000,
+      "price": 995,
       "name": "Укладання плитки на стіни",
       "cat": "plitochnye-raboty",
       "url": "https://www.rabotniki.ua/uk/plitochnye-raboty/kiev"
@@ -73,7 +73,7 @@
       "min": 150,
       "max": 300,
       "unit": "м²",
-      "price": 216,
+      "price": 218,
       "name": "Фарбування стін",
       "cat": "malyarnye-raboty",
       "url": "https://www.rabotniki.ua/uk/malyarnye-raboty/kiev"
@@ -139,11 +139,11 @@
       "url": "https://www.rabotniki.ua/uk/montazh-gipsokartona/kiev"
     },
     "wallpaper": {
-      "count": 81,
+      "count": 82,
       "min": 180,
       "max": 330,
       "unit": "м²",
-      "price": 243,
+      "price": 240,
       "name": "Поклейка шпалер",
       "cat": "pokleyka-oboev",
       "url": "https://www.rabotniki.ua/uk/pokleyka-oboev/kiev"
