@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "city": "kiev",
   "source": "rabotniki.ua",
   "stats": {
@@ -73,7 +73,7 @@
       "min": 150,
       "max": 300,
       "unit": "м²",
-      "price": 218,
+      "price": 217,
       "name": "Фарбування стін",
       "cat": "malyarnye-raboty",
       "url": "https://www.rabotniki.ua/uk/malyarnye-raboty/kiev"
@@ -83,7 +83,7 @@
       "min": 220,
       "max": 460,
       "unit": "м²",
-      "price": 332,
+      "price": 329,
       "name": "Укладання ламінату",
       "cat": "napolnye-pokrytiya",
       "url": "https://www.rabotniki.ua/uk/napolnye-pokrytiya/kiev"
@@ -93,7 +93,7 @@
       "min": 180,
       "max": 370,
       "unit": "м.пог.",
-      "price": 273,
+      "price": 285,
       "name": "Монтаж плінтуса",
       "cat": "napolnye-pokrytiya",
       "url": "https://www.rabotniki.ua/uk/napolnye-pokrytiya/kiev"
